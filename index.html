@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>
+      Program Logika Simulasi Proses Login Sederhana Menggunakan JavaScript
+    </title>
+  </head>
+  <body>
+    <script>
+      // Deklarasi dan inisialisasi data
+      const userData = [
+        { name: "budi", id: 1, password: 123 },
+        { name: "joko", id: 2, password: 456 },
+        { name: "abdul", id: 3, password: 789 },
+      ];
+
+      // Meminta input
+      let name = prompt("Masukkan nama Anda!").toLowerCase();
+      let password = parseInt(prompt("Masukkan password Anda!"));
+
+      const userFound = userData.find((e) => {
+        return e.name === name && e.password === password;
+      });
+
+      // Memeriksa hasil pencarian
+      if (userFound) {
+        console.log("✅ Anda berhasil login! Pengguna ditemukan");
+      } else {
+        console.log("❌ Anda gagal login! Pengguna tidak ditemukan");
+      }
+    </script>
+  </body>
+</html>
